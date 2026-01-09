@@ -1,0 +1,14 @@
+# Object files
+*.o
+
+# Executables
+memtest
+a.out
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE settings (optional, but good practice)
+.vscode/
+.idea/
