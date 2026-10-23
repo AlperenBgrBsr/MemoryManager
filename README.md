@@ -27,8 +27,8 @@ A custom implementation of a memory allocator in C++ utilizing `mmap` for page r
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/AlperenBgrBsr/MemoryEngine.git](https://github.com/AlperenBgrBsr/MemoryEngine.git)
-    cd MemoryEngine
+    git clone [https://github.com/AlperenBgrBsr/MemoryManager.git](https://github.com/AlperenBgrBsr/MemoryManager.git)
+    cd MemoryManager
     ```
 
 2.  **Compile:**
